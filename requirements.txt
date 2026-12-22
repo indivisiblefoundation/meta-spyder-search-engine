@@ -20,7 +20,7 @@ curio==1.6
 cython
 cython_test_exception_raiser
 dl==0.1.0
-docutils==0.22.4
+docutils==0.23.1
 email_validator==2.3.0
 eval_type_backport==0.3.1
 exceptiongroup==1.3.1
